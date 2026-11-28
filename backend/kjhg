@@ -1,0 +1,9 @@
+//command:
+
+npm init -y
+npm i express
+npx nodemon
+npm i dotenv
+npm install @google/generative-ai
+
+
